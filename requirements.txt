@@ -1,0 +1,13 @@
+openai
+regex
+tenacity
+transformers
+accelerate
+matplotlib
+plotly
+seaborn
+kaleido
+ternary
+scikit-learn
+holoviews
+
